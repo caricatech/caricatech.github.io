@@ -218,9 +218,7 @@
 .hero {
   padding: 96px 0 104px;
   overflow: hidden;
-  background:
-    radial-gradient(50% 60% at 90% 20%, var(--accent-soft), transparent 70%),
-    radial-gradient(40% 50% at 70% 100%, var(--leaf-soft), transparent 70%);
+  background: var(--bg);
 }
 
 .hero-grid {
@@ -297,7 +295,7 @@
 .hero-tile.t0 {
   top: 0;
   left: 0;
-  background: linear-gradient(135deg, #ffb347, #ff5e3a);
+  background: var(--coral);
   color: var(--accent-ink);
   border-color: transparent;
   transform: rotate(-6deg);
@@ -683,10 +681,7 @@ body:has(.product-dialog[open]) {
 .contact {
   padding: 64px;
   border-radius: 32px;
-  background:
-    radial-gradient(60% 80% at 100% 0%, rgba(255, 94, 58, 0.45), transparent 70%),
-    radial-gradient(50% 70% at 0% 100%, rgba(45, 212, 191, 0.3), transparent 70%),
-    var(--contact-bg);
+  background: var(--contact-bg);
   color: rgba(255, 255, 255, 0.82);
 }
 
@@ -759,9 +754,7 @@ body:has(.product-dialog[open]) {
 .product-custom {
   border-style: dashed;
   border-width: 2px;
-  background:
-    radial-gradient(80% 80% at 100% 0%, var(--leaf-soft), transparent 70%),
-    var(--surface);
+  background: var(--surface);
 }
 
 .product-custom .product-icon {
