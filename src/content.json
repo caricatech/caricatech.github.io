@@ -12,18 +12,147 @@
     {
       "name": "Carica Pharma",
       "category": "Pharmacy & retail",
-      "summary": "Run a pharmacy or store from one place — sales, stock, customers, suppliers, money and reports, on any device.",
+      "summary": "Run your pharmacy or store from one place: sales, stock, customers, suppliers, money and reports, on any device.",
       "description": [
-        "Carica Pharma handles everything from the till to the stock room to the end-of-month figures, so owners always know what they sold, what they hold, who owes them and what they owe.",
-        "It is built for retail and community pharmacies, supermarkets and general stores, and businesses with several people on the till — each with their own login, permissions and cash drawer."
+        "Carica Pharma is a complete business system for pharmacies and supermarkets. It handles everything from the till to the stock room to the end-of-month figures, so you always know what you sold, what you hold, who owes you, and what you owe."
       ],
-      "features": [
-        "Fast point of sale with barcode scanning — 2D pharmaceutical codes fill in batch and expiry automatically",
-        "Batch and expiry tracking with oldest-expiry-first selling, re-order levels and daily stock alerts by email",
-        "Prescriptions with refills, allergy warnings and a controlled-drugs register with witnessed balance checks",
-        "Retail and wholesale price lists, automatic promotions, and 7.5% VAT with an exportable VAT report",
-        "Customer and supplier ledgers, credit limits, PDF statements and weekly overdue reminders",
-        "Cash-drawer shifts, stock takes, returns and refunds, role-based permissions and a full audit log"
+      "sections": [
+        {
+          "title": "Who it's for",
+          "items": [
+            "Retail and community pharmacies — sell, dispense against prescriptions and keep a proper controlled-drugs register.",
+            "Supermarkets and general stores — scan barcodes, run promotions, sell wholesale and handle VAT.",
+            "Owners with more than one person on the till — each staff member gets their own login, permissions and cash drawer."
+          ]
+        },
+        {
+          "title": "The problems it solves",
+          "items": [
+            "“I don't really know how much stock I have.” → Live stock levels for every item and every batch, updated with each sale.",
+            "“Drugs expire on the shelf before we notice.” → Expiry tracking by batch, oldest-expiry-first selling, and alerts before items expire.",
+            "“The cash in the drawer never matches.” → Cash-drawer shifts with an opening float, expected cash and counted cash for every cashier.",
+            "“Customers owe us and we lose track.” → A running account for every customer, with statements you can print or share.",
+            "“We pay suppliers but can't say what we still owe them.” → Supplier accounts: what you owe each one, what you've paid, and a full history.",
+            "“Discounts and price changes happen without approval.” → Permissions for who can give discounts or change prices, and a record of every action.",
+            "“I only find out about problems at month end.” → A live dashboard and daily stock and overdue-account alerts by email."
+          ]
+        },
+        {
+          "title": "Selling: fast, accurate and hard to get wrong",
+          "items": [
+            "Point of Sale — a fast, touch-friendly counter screen: tap or scan an item, adjust the quantity and send it to payment.",
+            "Retail sales screen for pharmacy dispensing, with dosage instructions and services on the same order as drugs.",
+            "One search for everything — drugs and services in the same list, each keeping its own rules.",
+            "Barcode scanning — 2D pharmaceutical codes fill in the batch and expiry automatically.",
+            "Take cash, POS, transfer or account credit; discounts need the name of the person who approved them.",
+            "Printable receipts for every sale, refund and account payment — reprints are clearly marked.",
+            "Full or partial returns: stock goes back to its batch and the refund follows what the customer actually paid."
+          ]
+        },
+        {
+          "title": "Pricing, promotions and VAT",
+          "items": [
+            "Retail and wholesale price lists — wholesale customers get wholesale prices automatically.",
+            "Automatic promotions (“10% off”, “₦500 each”, “buy 5 or more”) by item or category, with start and end dates — the till applies the best offer and shows the saving.",
+            "Items set as VAT-exempt or standard 7.5%, added at the till on the discounted price and shown separately on receipts and invoices.",
+            "VAT report with output VAT, input VAT and the VAT payable figure for your return, exportable to Excel."
+          ]
+        },
+        {
+          "title": "Stock and inventory",
+          "items": [
+            "Batches and expiry dates for every item — oldest expiry is sold first and expired stock is never sold.",
+            "Bin card: a full movement history for every item with a running balance.",
+            "Receive stock against a purchase order, a supplier invoice or directly — scanning fills in the details.",
+            "Stock take: count, review the differences and post corrections with one click.",
+            "Re-order levels worked out from your actual sales and supplier lead time.",
+            "Low-stock, out-of-stock, expiring-soon and expired alerts on screen and by daily email.",
+            "Damaged items written off with a record of who did it and why."
+          ]
+        },
+        {
+          "title": "Pharmacy features",
+          "items": [
+            "Prescriptions with prescriber, medicines, dosage and refills — tracked so nothing is dispensed twice.",
+            "Prescription-only medicines flagged at the till.",
+            "Allergy warnings when a cashier tries to sell something that matches a patient's allergies.",
+            "Controlled-drugs register with every movement logged and balance checks witnessed by a second staff member.",
+            "Injections, tests, consultations and other services billed alongside drugs, deducting any stock they use."
+          ]
+        },
+        {
+          "title": "Customers, invoicing and suppliers",
+          "items": [
+            "A customer record and running account for everyone, including walk-ins.",
+            "Account credit, credit limits that only a manager can override, PDF statements and weekly overdue reminders.",
+            "Numbered PDF invoices that move from Draft → Issued → Supplied → Paid, with part payments, quotations and purchase orders.",
+            "Supplier accounts, payments by cash, transfer, POS or cheque, returns to supplier and supplier statements."
+          ]
+        },
+        {
+          "title": "Cash control, expenses and reports",
+          "items": [
+            "Cash-drawer shifts: open with a float, count at close, see the expected amount and the difference, then lock the shift.",
+            "Expense requests with receipts, manager approval and a full timeline; supplier payments count as expenses automatically.",
+            "Live dashboard: revenue by cash, POS and transfer, cash at hand, expenses, gross profit and margin, invoices and stock alerts.",
+            "Profit by product, category or cashier using the real cost of each batch sold; VAT, sales, stock, purchase and expense reports exportable to Excel."
+          ]
+        },
+        {
+          "title": "Security and control",
+          "items": [
+            "Personal logins and roles such as Cashier, Pharmacist or Store Keeper, with per-person permission tweaks.",
+            "Screen lock with one click or Ctrl + Shift + L, and automatic lock after inactivity.",
+            "Deactivate a staff account instantly — they are signed out on their next action.",
+            "Protection against double entries and clashes between cashiers at the same moment.",
+            "Nothing is quietly deleted — payments are voided with a reason and the history remains."
+          ]
+        },
+        {
+          "title": "How it helps you improve",
+          "items": [
+            "Less stock loss, fewer cash discrepancies and better cash flow.",
+            "Smarter buying from re-order suggestions based on what actually sells.",
+            "Accurate profit from the real cost of the batches sold.",
+            "Easier compliance: a VAT report ready for filing, a witnessed controlled-drugs register, prescription records and a full activity history.",
+            "More time for customers — fast scanning, automatic pricing and one-click receipts keep the queue moving."
+          ]
+        },
+        {
+          "title": "Getting started",
+          "items": [
+            "Set up your business: company details, logo, VAT settings and screen-lock time.",
+            "Add your items — bulk upload from a spreadsheet — and receive opening stock with batches and expiry dates.",
+            "Add your team with roles and permissions, then your customers and suppliers with opening balances.",
+            "Open a shift and you're live. We help with setup, data import and staff training."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Do I need special hardware?",
+          "a": "No. Any computer, tablet or phone with a modern web browser will do. A standard barcode scanner and a receipt printer are optional extras that work out of the box."
+        },
+        {
+          "q": "Does it work on phones?",
+          "a": "Yes. It runs in the browser on desktops, laptops, tablets and phones, behaves like an app on phones and can be installed to the home screen."
+        },
+        {
+          "q": "Can I control what each staff member sees and does?",
+          "a": "Yes. Roles and individual permissions decide who can sell, give discounts, change prices, approve expenses, view reports and more."
+        },
+        {
+          "q": "What happens if two people work at the same time?",
+          "a": "That's what it's built for. Each cashier has their own shift, and the system prevents conflicts such as two people paying for the same order."
+        },
+        {
+          "q": "Is my data kept safe?",
+          "a": "Every user has their own password, the screen locks when idle, deactivated staff are signed out immediately, and every important action is logged."
+        },
+        {
+          "q": "Can I get my data out?",
+          "a": "Yes. Reports export to Excel, and statements and invoices to PDF."
+        }
       ],
       "link": ""
     },

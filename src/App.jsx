@@ -260,6 +260,33 @@ function ProductDialog({ product, onClose }) {
               </ul>
             </>
           )}
+          {product.sections?.length > 0 && (
+            <div className="dialog-sections">
+              {product.sections.map((sec, i) => (
+                <details key={sec.title} open={i === 0}>
+                  <summary>{sec.title}</summary>
+                  <ul className="feature-list">
+                    {(sec.items || []).map((it, j) => (
+                      <li key={j}>{it}</li>
+                    ))}
+                  </ul>
+                </details>
+              ))}
+            </div>
+          )}
+          {product.faq?.length > 0 && (
+            <>
+              <h4>Questions</h4>
+              <div className="dialog-sections">
+                {product.faq.map((f) => (
+                  <details key={f.q}>
+                    <summary>{f.q}</summary>
+                    <p>{f.a}</p>
+                  </details>
+                ))}
+              </div>
+            </>
+          )}
           <div className="dialog-note">
             <span>
               <Icon name="sliders" /> Customisable to your operations

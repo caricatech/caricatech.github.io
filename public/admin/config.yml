@@ -56,6 +56,25 @@ collections:
                 widget: list
                 required: false
                 field: { name: feature, label: Feature, widget: text }
+              - name: sections
+                label: Detail sections (collapsible)
+                widget: list
+                required: false
+                summary: "{{fields.title}}"
+                fields:
+                  - { name: title, label: Section title, widget: string }
+                  - name: items
+                    label: Points
+                    widget: list
+                    field: { name: item, label: Point, widget: text }
+              - name: faq
+                label: Questions & answers
+                widget: list
+                required: false
+                summary: "{{fields.q}}"
+                fields:
+                  - { name: q, label: Question, widget: string }
+                  - { name: a, label: Answer, widget: text }
               - { name: link, label: Product / demo URL, widget: string, required: false }
 
           - name: values

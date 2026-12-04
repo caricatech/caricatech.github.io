@@ -786,3 +786,47 @@ body:has(.product-dialog[open]) {
 .dialog-note .icon {
   color: var(--leaf);
 }
+
+/* Collapsible sections in the product dialog */
+.dialog-sections {
+  display: grid;
+  border-top: 1px solid var(--border);
+}
+
+.dialog-sections details {
+  border-bottom: 1px solid var(--border);
+}
+
+.dialog-sections summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 14px 2px;
+  cursor: pointer;
+  list-style: none;
+  font-weight: 700;
+  color: var(--text-h);
+}
+
+.dialog-sections summary::-webkit-details-marker {
+  display: none;
+}
+
+.dialog-sections summary::after {
+  content: '+';
+  flex: none;
+  font-size: 1.3rem;
+  font-weight: 500;
+  line-height: 1;
+  color: var(--accent);
+}
+
+.dialog-sections details[open] summary::after {
+  content: '−';
+}
+
+.dialog-sections details > ul,
+.dialog-sections details > p {
+  padding: 0 2px 18px;
+}
