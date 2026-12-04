@@ -291,9 +291,11 @@ function ProductDialog({ product, onClose }) {
             <span>
               <Icon name="sliders" /> Customisable to your operations
             </span>
-            <span>
-              <Icon name="cloud" /> Runs online, offline or both
-            </span>
+            {product.offline !== false && (
+              <span>
+                <Icon name="cloud" /> Runs online, offline or both
+              </span>
+            )}
           </div>
           <div className="dialog-actions">
             {igDm && (

@@ -75,6 +75,7 @@ collections:
                 fields:
                   - { name: q, label: Question, widget: string }
                   - { name: a, label: Answer, widget: text }
+              - { name: offline, label: "Show 'Runs online, offline or both'", widget: boolean, default: true, required: false }
               - { name: link, label: Product / demo URL, widget: string, required: false }
 
           - name: values

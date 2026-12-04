@@ -438,8 +438,8 @@
           "a": "Yes. Beneficiary records include personal details, vital signs and custom fields you design, with paper intake forms that can be scanned in."
         },
         {
-          "q": "Does it work in the field without good internet?",
-          "a": "Teams can print intake forms, fill them in on paper during an outreach and scan them in later. Like all Carica apps, it can also run on a local server that works offline."
+          "q": "Can we collect records during field outreaches?",
+          "a": "Yes. Teams can print intake forms, fill them in on paper during an outreach and scan them in later — the system reads each form and fills in the record."
         },
         {
           "q": "Is our data safe?",
@@ -450,7 +450,8 @@
           "a": "Yes. Roles and permissions decide who can edit content, manage donations, send newsletters, view beneficiary records and more."
         }
       ],
-      "link": ""
+      "link": "",
+      "offline": false
     }
   ],
   "values": [
