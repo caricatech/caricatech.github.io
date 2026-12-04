@@ -317,18 +317,138 @@
     {
       "name": "Carica NGO",
       "category": "Non-profit & community",
-      "summary": "A website and management platform for NGOs — programmes, events, donations, newsletters and beneficiary records, all run from one admin studio.",
+      "summary": "Run your NGO from one place: a professional website, online donations, newsletters, volunteers and beneficiary records, all managed from one admin studio.",
       "description": [
-        "Carica NGO gives a non-profit a professional public website and the back office to run it. The team publishes programmes, events, stories, publications and impact figures, and supporters can donate online, subscribe to newsletters or sign up to get involved.",
-        "Behind the scenes, an admin studio handles donations and donor records, newsletters, enquiries and beneficiary records — with roles and permissions for every staff member and a full audit log."
+        "Carica NGO gives a non-profit everything it needs to tell its story and run its work. Supporters see a professional website with your programmes, impact and news, and can donate, volunteer or partner with you online. Behind it, your team manages content, donors, newsletters, requests and beneficiary records from one secure studio."
       ],
-      "features": [
-        "Public website with programmes, events, blog, gallery, publications, partners, team and impact stories — all editable from the admin studio",
-        "Online donations through Flutterwave, with a donor ledger and printable PDF records",
-        "Newsletters with subscriber management and open and click tracking",
-        "Volunteer and partnership requests, plus a contact inbox",
-        "Beneficiary records with custom fields and vitals — paper intake forms can be scanned and read automatically (OCR)",
-        "Role-based permissions, passkey sign-in and a full audit log"
+      "sections": [
+        {
+          "title": "Who it's for",
+          "items": [
+            "NGOs, foundations and charities that want a credible public presence and a simple way to run their operations.",
+            "Health and community outreach organisations that keep records for the people they serve.",
+            "Faith-based and community groups that raise funds, run events and communicate with members.",
+            "Teams with several staff — each person gets their own login, role and permissions."
+          ]
+        },
+        {
+          "title": "The problems it solves",
+          "items": [
+            "“Our website is out of date and we can't update it ourselves.” → Every page, programme, story and photo is edited from the admin studio — no developer needed.",
+            "“Donors want to give online.” → Secure online donations through Flutterwave, with every gift recorded against the donor.",
+            "“We don't know who our donors are or how much they've given.” → A donor ledger with each donor's total given, last donation and full history.",
+            "“Our newsletters go out but we don't know if anyone reads them.” → Newsletters with open, click and bounce tracking.",
+            "“Volunteer and partner enquiries get lost in email.” → Every request lands in one inbox with a status you can follow up.",
+            "“Field records are on paper.” → Print intake forms, then scan them back in — the system reads the form and fills in the record.",
+            "“Funders ask for our impact numbers.” → Impact figures that can update live from your own data."
+          ]
+        },
+        {
+          "title": "Your public website",
+          "items": [
+            "Home, About, Programmes, Impact, Research, News, Events, Gallery and Partners pages.",
+            "Governance and Transparency pages to publish reports and build trust with funders.",
+            "Privacy policy, terms of use, safeguarding and any number of custom pages you create yourself.",
+            "Search-engine friendly, with an automatic sitemap so your pages can be found on Google."
+          ]
+        },
+        {
+          "title": "Programmes, impact and stories",
+          "items": [
+            "Programmes with their own pages, locations and status.",
+            "Impact stories with photos and quotes from the people you serve.",
+            "Impact figures — people reached, volunteers, programmes, events held and more — entered by hand or counted live from your data.",
+            "Publications and research: upload reports, toolkits and financial or governance documents for download."
+          ]
+        },
+        {
+          "title": "Donations and donors",
+          "items": [
+            "Online donations through Flutterwave, with secure confirmation before a gift is marked as paid.",
+            "Donors can give anonymously if they choose.",
+            "Every donation is tracked as pending, successful, failed or cancelled.",
+            "A donor ledger for each supporter, with a ledger number, total given, last donation and a running balance of every entry."
+          ]
+        },
+        {
+          "title": "Get involved",
+          "items": [
+            "Volunteer sign-up with areas of interest, availability (weekdays, weekends, remote) and an optional CV.",
+            "Partnership applications from organisations, covering funding, implementation, research, logistics and more.",
+            "Programme requests from communities, marked routine, urgent or emergency.",
+            "A contact form, with every message and request tracked from new to contacted to closed."
+          ]
+        },
+        {
+          "title": "Events",
+          "items": [
+            "Publish outreaches, trainings, conferences, campaigns and webinars.",
+            "In-person or online events with dates, location, cover image and a registration link.",
+            "Upcoming and past events listed automatically on the website."
+          ]
+        },
+        {
+          "title": "Newsletters",
+          "items": [
+            "Newsletter sign-up with double opt-in, so only confirmed subscribers receive mail.",
+            "Write newsletters in the studio, preview exactly how they will look, and send now or schedule for later.",
+            "Open and click tracking for every subscriber, plus bounce handling.",
+            "One-click unsubscribe that works with Gmail and Outlook, and a public archive of past newsletters."
+          ]
+        },
+        {
+          "title": "Beneficiary records",
+          "items": [
+            "Records for the people you serve: personal details, emergency contact, blood group, genotype and allergies.",
+            "Vital signs over time: blood pressure, pulse, temperature, respiratory rate, oxygen saturation, blood glucose, height, weight and BMI.",
+            "Custom fields you design yourself — text, numbers, dates, dropdowns and more — so the form fits your programme.",
+            "Printable intake forms for outreaches; scan a photo or PDF of a completed form and the system reads it (OCR) and fills in the record for you to check."
+          ]
+        },
+        {
+          "title": "Your team and security",
+          "items": [
+            "Two admin areas: a content studio for day-to-day work and an admin panel for users, roles and settings.",
+            "Roles and fine-grained permissions for every staff member.",
+            "Sign in with a password plus two-factor authentication, or with a passkey (fingerprint or face).",
+            "A full audit log of who changed what and when."
+          ]
+        },
+        {
+          "title": "Getting started",
+          "items": [
+            "Add your organisation's details, logo and pages.",
+            "Load your programmes, team, partners, gallery and first impact stories.",
+            "Connect your Flutterwave account for donations and your email provider for newsletters.",
+            "Create staff accounts and roles, and you're live. We help with setup, content and staff training."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Can we update the website ourselves?",
+          "a": "Yes. Every page, programme, event, story, photo and document is edited from the admin studio. No coding is needed."
+        },
+        {
+          "q": "How do online donations work?",
+          "a": "Donors pay securely through Flutterwave. The payment is confirmed with Flutterwave before it is marked as successful and added to the donor's ledger."
+        },
+        {
+          "q": "Can we keep records for the people we serve?",
+          "a": "Yes. Beneficiary records include personal details, vital signs and custom fields you design, with paper intake forms that can be scanned in."
+        },
+        {
+          "q": "Does it work in the field without good internet?",
+          "a": "Teams can print intake forms, fill them in on paper during an outreach and scan them in later. Like all Carica apps, it can also run on a local server that works offline."
+        },
+        {
+          "q": "Is our data safe?",
+          "a": "Every staff member has their own login with roles and permissions, two-factor authentication or passkeys, and every change is recorded in an audit log."
+        },
+        {
+          "q": "Can we change what each staff member can do?",
+          "a": "Yes. Roles and permissions decide who can edit content, manage donations, send newsletters, view beneficiary records and more."
+        }
       ],
       "link": ""
     }
