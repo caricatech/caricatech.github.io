@@ -259,16 +259,6 @@ function ProductDialog({ product, onClose }) {
               </ul>
             </>
           )}
-          {product.stack?.length > 0 && (
-            <>
-              <h4>Built with</h4>
-              <ul className="chips">
-                {product.stack.map((t) => (
-                  <li key={t}>{t}</li>
-                ))}
-              </ul>
-            </>
-          )}
           <div className="dialog-actions">
             {igDm && (
               <a className="btn btn-primary" href={igDm} target="_blank" rel="noreferrer">

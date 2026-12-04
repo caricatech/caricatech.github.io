@@ -26,12 +26,6 @@
         "Customer and supplier ledgers, credit limits, PDF statements and weekly overdue reminders",
         "Cash-drawer shifts, stock takes, returns and refunds, role-based permissions and a full audit log"
       ],
-      "stack": [
-        "Laravel",
-        "Livewire",
-        "PostgreSQL / MySQL",
-        "Docker"
-      ],
       "link": ""
     },
     {
@@ -51,12 +45,6 @@
         "Billing, deposits, pay-later accounts, refunds and patient statements",
         "Inventory with bin cards, asset management, expenses and an activity log"
       ],
-      "stack": [
-        "Laravel",
-        "Livewire",
-        "Octane",
-        "Docker"
-      ],
       "link": ""
     },
     {
@@ -74,14 +62,6 @@
         "Volunteer and partnership requests, plus a contact inbox",
         "Beneficiary records with custom fields and vitals — paper intake forms can be scanned and read automatically (OCR)",
         "Role-based permissions, passkey sign-in and a full audit log"
-      ],
-      "stack": [
-        "Laravel",
-        "Filament",
-        "Livewire",
-        "Flutterwave",
-        "Tesseract OCR",
-        "Docker"
       ],
       "link": ""
     }

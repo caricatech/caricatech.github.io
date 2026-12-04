@@ -57,11 +57,6 @@ collections:
                 widget: list
                 required: false
                 field: { name: feature, label: Feature, widget: text }
-              - name: stack
-                label: Built with
-                widget: list
-                required: false
-                field: { name: tech, label: Technology, widget: string }
               - { name: link, label: Product / demo URL, widget: string, required: false }
 
           - name: values
