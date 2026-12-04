@@ -159,19 +159,159 @@
     {
       "name": "Carica Lab",
       "category": "Laboratory & diagnostics",
-      "summary": "Manage a medical laboratory or diagnostic centre end to end — registration, test orders, results, blood bank, billing and quality control.",
+      "summary": "Run your laboratory or diagnostic centre from one place: patients, test orders, samples, results, blood bank, billing and quality control, on any device.",
       "description": [
-        "Carica Lab takes a patient through a diagnostic centre from start to finish: registration at the front desk, ordering investigations, sample and result handling in the lab and radiology, and payment at the cash point.",
-        "Each team gets its own dashboard — front desk, laboratory, radiology, cash point and admin — and every action is logged, so managers can track turnaround times, critical results and money in one place."
+        "Carica Lab is a complete management system for medical laboratories and diagnostic centres. It follows every patient from the front desk to the lab bench to the cash point, so you always know which samples are waiting, which results are ready, which values are critical, and who has paid."
       ],
-      "features": [
-        "Patient registration, electronic medical records and full result history",
-        "Test ordering, waiting list, result templates and automatic flagging of critical results",
-        "Turnaround-time (TAT) reports and referral tracking",
-        "Blood bank: donor records, eligibility screening and blood stock management",
-        "Quality control runs and equipment logs",
-        "Billing, deposits, pay-later accounts, refunds and patient statements",
-        "Inventory with bin cards, asset management, expenses and an activity log"
+      "sections": [
+        {
+          "title": "Who it's for",
+          "items": [
+            "Medical laboratories — register patients, order tests, collect samples and release validated results.",
+            "Diagnostic centres with radiology — lab and imaging results for the same patient in one record.",
+            "Hospital labs and blood banks — donor screening, blood stock and quality control in the same system.",
+            "Centres with several teams — front desk, lab scientists, radiographers, cashiers and managers each get their own dashboard, login and permissions."
+          ]
+        },
+        {
+          "title": "The problems it solves",
+          "items": [
+            "“We lose track of which samples are still waiting.” → A live waiting list from order to sample collection to result.",
+            "“A critical value was found but nobody was told.” → Critical values are flagged automatically and must be acknowledged, with who they were communicated to, before the result can be released.",
+            "“Our QC is on paper and nobody checks it.” → Every QC run is checked against Westgard rules, with charts and rejected runs that need a note.",
+            "“Reagents run out without warning.” → Each test uses up the reagents it needs from stock automatically, with a bin card for every item.",
+            "“We can't say how long results take.” → Turnaround-time reports from sample collection to validation.",
+            "“Patients owe us and we lose count.” → A running account for every patient, with deposits, pay-later and printable statements.",
+            "“Anyone can change anything.” → Roles, permissions and an activity log of who did what and when."
+          ]
+        },
+        {
+          "title": "Patients and records",
+          "items": [
+            "Quick patient registration at the front desk, with HMO patients and referrals captured.",
+            "Electronic medical record for every patient, with past visits, orders and results in one place.",
+            "Full result history for each patient, viewable and printable at any time.",
+            "Fast patient search across the whole register."
+          ]
+        },
+        {
+          "title": "Orders, samples and results",
+          "items": [
+            "Order lab, radiology and blood-bank investigations in one go, with referrals recorded on the order.",
+            "Waiting list of orders by status, so every team knows what's next.",
+            "Sample collection with printable sample labels.",
+            "Result templates for each investigation — numeric parameters with reference ranges, option lists or free-text reports.",
+            "Radiology results uploaded as reports and images alongside lab results.",
+            "Results are entered, then validated by an authorised scientist before release."
+          ]
+        },
+        {
+          "title": "Critical results",
+          "items": [
+            "Set critical low and high limits for any result parameter.",
+            "Values outside those limits are flagged automatically on a dedicated Critical results page.",
+            "Each critical value must be acknowledged, recording who it was communicated to and when.",
+            "A result with an unacknowledged critical value can't be validated — so no panic value is released unseen."
+          ]
+        },
+        {
+          "title": "Quality control",
+          "items": [
+            "Record QC materials with their target mean and standard deviation.",
+            "Every QC run is evaluated against Westgard rules (1-2s, 1-3s, 2-2s, R-4s, 4-1s, 10x) and marked accepted, warning or rejected.",
+            "Levey-Jennings style charts show each material's runs over time.",
+            "Rejected runs require a note, and today's rejected runs are highlighted."
+          ]
+        },
+        {
+          "title": "Blood bank",
+          "items": [
+            "Donor register with a donor medical record and donation history.",
+            "Eligibility screening before donation — weight, haemoglobin and other checks against your own settings.",
+            "Infectious-disease screening including HIV, HBsAg, HCV and syphilis.",
+            "Deferrals with reasons and a 'deferred until' date, and donation intervals enforced automatically.",
+            "Blood stock by component, with expiry tracked."
+          ]
+        },
+        {
+          "title": "Inventory, reagents and equipment",
+          "items": [
+            "Inventory of reagents and consumables, with CSV import and export.",
+            "Link each investigation to the materials it uses — stock is deducted automatically when the test is ordered, and an order can't go through if stock is short.",
+            "Bin card: a full movement history with a running balance for every item.",
+            "Asset and equipment register with service, repair and calibration logs, and alerts when maintenance is due or overdue."
+          ]
+        },
+        {
+          "title": "Billing and payments",
+          "items": [
+            "Take payment by cash, POS or bank transfer at the cash point.",
+            "Patient deposits and pay-later accounts, with balances updated as you go.",
+            "Invoices, refunds with receipts, and a full payment history.",
+            "Patient accounts and statements of account for any patient."
+          ]
+        },
+        {
+          "title": "Reports and dashboards",
+          "items": [
+            "Role-based dashboards for admin, front desk, laboratory, radiology and cash point.",
+            "Order, cash, pay-later and expense reports, exportable to CSV.",
+            "Turnaround-time (TAT) report and referrals report.",
+            "Expense requests with attached receipts, approval and payment."
+          ]
+        },
+        {
+          "title": "Security and control",
+          "items": [
+            "Personal logins for every staff member, with roles and fine-grained permissions.",
+            "Activate, deactivate and reset staff passwords from user management.",
+            "Activity log of every important action — who did it, when, and what changed.",
+            "Result and expense files are stored privately and only downloadable by staff with the right permission."
+          ]
+        },
+        {
+          "title": "Your public website",
+          "items": [
+            "A public home page for your centre, with your logo and company profile.",
+            "Blog with images and comments to share health tips and news.",
+            "About us and terms pages you edit yourself, and your bank details shown on invoices."
+          ]
+        },
+        {
+          "title": "Getting started",
+          "items": [
+            "Set up your company profile, logo and bank accounts.",
+            "Add your investigation types, sample types, investigations and result templates.",
+            "Load your inventory (CSV upload supported) and link reagents to each investigation.",
+            "Create roles and staff logins, then register your first patient and you're live. We help with setup, data import and staff training."
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Do I need special hardware?",
+          "a": "No. Any computer, tablet or phone with a modern web browser will do. A label printer for sample labels is an optional extra."
+        },
+        {
+          "q": "Does it work on phones and tablets?",
+          "a": "Yes. It runs in the browser on any device and can be installed to the home screen like an app."
+        },
+        {
+          "q": "Can it handle radiology as well as lab tests?",
+          "a": "Yes. Radiology investigations are ordered and paid for like any other test, and their reports and images are uploaded to the same patient record."
+        },
+        {
+          "q": "How are critical results handled?",
+          "a": "You set critical limits per parameter. Anything outside them is flagged, must be acknowledged with who it was communicated to, and the result can't be validated until it is."
+        },
+        {
+          "q": "Can I control what each staff member sees and does?",
+          "a": "Yes. Roles and individual permissions decide who can register patients, post results, validate them, take payments, view reports and more."
+        },
+        {
+          "q": "Can I get my data out?",
+          "a": "Yes. Reports export to CSV, and results, invoices and statements can be printed."
+        }
       ],
       "link": ""
     },
