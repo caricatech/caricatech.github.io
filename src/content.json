@@ -2,10 +2,10 @@
   "company": {
     "name": "Carica Tech",
     "pronunciation": "KA-ri-ka",
-    "tagline": "Software that runs pharmacies, labs and public services.",
-    "intro": "Carica Tech builds reliable business systems for healthcare and beyond — designed in Nigeria for the way people actually work, from the pharmacy counter to the lab bench to the roadside checkpoint.",
+    "tagline": "We build apps that fit the way you work.",
+    "intro": "Carica Tech designs and builds web apps for any kind of business or organisation — shops and pharmacies, labs and clinics, non-profits, schools and startups. From point-of-sale and records systems to donor platforms and custom tools, designed in Nigeria and built to last.",
     "instagram": "caricatech.io",
-    "email": "chinweokwu727@gmail.com",
+    "email": "",
     "github": "https://github.com/caricatech",
     "location": "Warri, Nigeria"
   },
@@ -26,7 +26,12 @@
         "Customer and supplier ledgers, credit limits, PDF statements and weekly overdue reminders",
         "Cash-drawer shifts, stock takes, returns and refunds, role-based permissions and a full audit log"
       ],
-      "stack": ["Laravel", "Livewire", "PostgreSQL / MySQL", "Docker"],
+      "stack": [
+        "Laravel",
+        "Livewire",
+        "PostgreSQL / MySQL",
+        "Docker"
+      ],
       "link": ""
     },
     {
@@ -46,52 +51,58 @@
         "Billing, deposits, pay-later accounts, refunds and patient statements",
         "Inventory with bin cards, asset management, expenses and an activity log"
       ],
-      "stack": ["Laravel", "Livewire", "Octane", "Docker"],
+      "stack": [
+        "Laravel",
+        "Livewire",
+        "Octane",
+        "Docker"
+      ],
       "link": ""
     },
     {
-      "name": "Carica Tax",
-      "category": "Revenue & enforcement",
-      "summary": "Collect and enforce daily vehicle tax — owners buy tickets online, and officers confirm payment in seconds by scanning a QR code.",
+      "name": "Carica NGO",
+      "category": "Non-profit & community",
+      "summary": "A website and management platform for NGOs — programmes, events, donations, newsletters and beneficiary records, all run from one admin studio.",
       "description": [
-        "Vehicle owners register their vehicles, buy daily tax tickets for any number of days and pay online. Every paid ticket carries a QR code and ticket number that enforcement officers can scan or type in the field to confirm it is valid.",
-        "Administrators set prices per vehicle type, collect cash, issue and waive fines, and manage staff accounts — with every check and payment logged."
+        "Carica NGO gives a non-profit a professional public website and the back office to run it. The team publishes programmes, events, stories, publications and impact figures, and supporters can donate online, subscribe to newsletters or sign up to get involved.",
+        "Behind the scenes, an admin studio handles donations and donor records, newsletters, enquiries and beneficiary records — with roles and permissions for every staff member and a full audit log."
       ],
       "features": [
-        "Owner portal with generated Owner and Vehicle IDs and a full ticket history",
-        "Tickets priced by vehicle type and number of days, with no overlapping tickets for the same vehicle",
-        "Online payment via the Remita flow (card, bank transfer and USSD), plus cash collection by staff",
-        "QR code on every ticket, confirmed by camera scan, image scan, ticket number or payment reference",
-        "Fines that automatically suspend a vehicle until they are paid or waived",
-        "Separate Administrator and Enforcement officer roles, with every check logged"
+        "Public website with programmes, events, blog, gallery, publications, partners, team and impact stories — all editable from the admin studio",
+        "Online donations through Flutterwave, with a donor ledger and printable PDF records",
+        "Newsletters with subscriber management and open and click tracking",
+        "Volunteer and partnership requests, plus a contact inbox",
+        "Beneficiary records with custom fields and vitals — paper intake forms can be scanned and read automatically (OCR)",
+        "Role-based permissions, passkey sign-in and a full audit log"
       ],
-      "stack": ["Java", "PostgreSQL", "JavaScript", "Tailwind CSS"],
+      "stack": [
+        "Laravel",
+        "Filament",
+        "Livewire",
+        "Flutterwave",
+        "Tesseract OCR",
+        "Docker"
+      ],
       "link": ""
     }
   ],
   "values": [
     {
-      "title": "Built from the inside",
-      "text": "Our founder spent four years as a hospital pharmacy technician before writing code. We build for workflows we have lived, not guessed."
+      "title": "Built around your work",
+      "text": "We learn how your team actually works before writing a line of code, so the software fits the job — not the other way round."
     },
     {
       "title": "Secure by default",
-      "text": "Role-based access, full audit logs and careful handling of patient and financial data, in line with NDPR."
+      "text": "Role-based access, full audit logs and careful handling of personal and financial data, in line with NDPR."
     },
     {
       "title": "Works anywhere",
-      "text": "Runs in the browser on any device — desktop at the counter, tablet in the lab, phone in the field."
+      "text": "Runs in the browser on any device — desktop in the office, tablet on the floor, phone on the go."
     },
     {
       "title": "Real support",
       "text": "Onboarding, training and help when you need it — by Instagram, WhatsApp or remote desktop, explained in plain language."
     }
   ],
-  "story": "Carica is named after Carica papaya — the pawpaw tree. Its fruit, leaves and seeds have been used in medicine for generations, and it grows almost anywhere. That's what we want our software to be: genuinely useful, and at home wherever people work.",
-  "founder": {
-    "name": "Chinweokwu Onwuenwosi",
-    "role": "Founder & lead developer",
-    "bio": "A backend-focused full-stack developer who builds healthtech systems with PHP, Laravel and Livewire, and a former hospital pharmacy technician.",
-    "portfolio": "https://onwuenwosi.github.io/Portfolio/"
-  }
+  "story": "Carica is named after Carica papaya — the pawpaw tree. Its fruit, leaves and seeds are all useful, and it grows almost anywhere. That's what we want our software to be: genuinely useful, and at home in any kind of business."
 }

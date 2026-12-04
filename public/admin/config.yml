@@ -73,12 +73,3 @@ collections:
               - { name: text, label: Text, widget: text }
 
           - { name: story, label: The name story, widget: text }
-
-          - name: founder
-            label: Founder
-            widget: object
-            fields:
-              - { name: name, label: Name, widget: string }
-              - { name: role, label: Role, widget: string }
-              - { name: bio, label: Short bio, widget: text }
-              - { name: portfolio, label: Portfolio URL, widget: string, required: false }

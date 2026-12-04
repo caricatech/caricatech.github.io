@@ -66,6 +66,14 @@ function Icon({ name }) {
         <path d="M14 14h3v3h-3zM20 14v.01M14 20h.01M17 20h4v-3" />
       </>
     ),
+    ngo: (
+      <>
+        <circle cx="9" cy="8" r="3" />
+        <path d="M3 20a6 6 0 0 1 12 0" />
+        <path d="M16 11.5c1.2-1.3 3.5-.6 3.5 1.2 0 1.9-3.5 3.8-3.5 3.8s-3.5-1.9-3.5-3.8" />
+      </>
+    ),
+    spark: <path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6" />,
     shield: <path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6l-8-3Z" />,
     device: (
       <>
@@ -86,7 +94,7 @@ function Icon({ name }) {
   )
 }
 
-const PRODUCT_ICONS = ['pharma', 'lab', 'tax']
+const PRODUCT_ICONS = ['pharma', 'lab', 'ngo', 'spark']
 const VALUE_ICONS = ['heart', 'shield', 'device', 'chat']
 
 function Logo() {
@@ -284,8 +292,8 @@ function Products() {
   return (
     <section className="section" id="products">
       <div className="container">
-        <p className="kicker">Products</p>
-        <h2>One family of systems, each built for a real workplace.</h2>
+        <p className="kicker">What we've built</p>
+        <h2>Real systems for real workplaces — and yours could be next.</h2>
         <div className="products-grid">
           {products.map((p, i) => (
             <article className="card product" key={p.name}>
@@ -304,6 +312,22 @@ function Products() {
               </span>
             </article>
           ))}
+          {igDm && (
+            <a className="card product product-custom" href={igDm} target="_blank" rel="noreferrer">
+              <span className="product-icon">
+                <Icon name="spark" />
+              </span>
+              <span className="category">Custom software</span>
+              <h3>Your app</h3>
+              <p>
+                Booking, inventory, school, church, logistics, a client portal or something new —
+                tell us what you need and we'll design and build it with you.
+              </p>
+              <span className="more">
+                Start a conversation <Icon name="right" />
+              </span>
+            </a>
+          )}
         </div>
         <ProductDialog product={open} onClose={() => setOpen(null)} />
       </div>
@@ -345,7 +369,7 @@ function About() {
           </h2>
           <p className="lead">{story}</p>
         </div>
-        {founder && (
+        {founder?.name && (
           <div className="card founder">
             <p className="kicker">Founder</p>
             <h3>{founder.name}</h3>
@@ -371,8 +395,8 @@ function Contact() {
           <p className="kicker">Contact</p>
           <h2>Want Carica in your business?</h2>
           <p className="lead">
-            Tell us about your pharmacy, lab or organisation and we’ll show you a demo.
-            {ig && ' Instagram is the fastest way to reach us.'}
+            Tell us about your business or idea and we’ll show you what we can build.
+            {ig && ' Send us a message on Instagram.'}
           </p>
           <div className="cta">
             {igDm && (

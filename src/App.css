@@ -377,7 +377,7 @@
 /* Products */
 .products-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: 20px;
 }
 
@@ -407,7 +407,7 @@
   margin-bottom: 8px;
 }
 
-.product:nth-child(2) .product-icon {
+.product:nth-child(3n + 2) .product-icon {
   background: var(--leaf-soft);
   color: var(--leaf);
 }
@@ -465,7 +465,7 @@
   transform: translateX(3px);
 }
 
-@media (max-width: 900px) {
+@media (max-width: 680px) {
   .products-grid {
     grid-template-columns: 1fr;
   }
@@ -753,4 +753,18 @@ body:has(.product-dialog[open]) {
 :root[data-theme='dark'] .logo-mark {
   border-radius: 22%;
   box-shadow: 0 0 0 1px #334155;
+}
+
+/* "Your app" card: invites custom work */
+.product-custom {
+  border-style: dashed;
+  border-width: 2px;
+  background:
+    radial-gradient(80% 80% at 100% 0%, var(--leaf-soft), transparent 70%),
+    var(--surface);
+}
+
+.product-custom .product-icon {
+  background: var(--leaf-soft);
+  color: var(--leaf);
 }
