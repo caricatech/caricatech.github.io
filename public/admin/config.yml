@@ -1,0 +1,84 @@
+# Admin panel for the Carica Tech site: https://caricatech.github.io/admin/
+# Every "Save" commits src/content.json to GitHub, which redeploys the site.
+
+backend:
+  name: github
+  repo: caricatech/caricatech.github.io
+  branch: main
+  commit_messages:
+    update: "Update site content via admin"
+
+site_url: https://caricatech.github.io/
+display_url: https://caricatech.github.io/
+
+media_folder: public/uploads
+public_folder: /uploads
+
+editor:
+  preview: false
+
+collections:
+  - name: site
+    label: Carica Tech
+    files:
+      - name: content
+        label: Site content
+        file: src/content.json
+        format: json
+        fields:
+          - name: company
+            label: Company & hero
+            widget: object
+            collapsed: false
+            fields:
+              - { name: name, label: Company name, widget: string }
+              - { name: pronunciation, label: Pronunciation, widget: string, required: false, hint: "e.g. KA-ri-ka" }
+              - { name: tagline, label: Headline, widget: string }
+              - { name: intro, label: Intro paragraph, widget: text }
+              - { name: instagram, label: Instagram handle, widget: string, required: false, hint: "Without the @, e.g. caricatech.io" }
+              - { name: email, label: Email, widget: string, required: false }
+              - { name: github, label: GitHub URL, widget: string, required: false }
+              - { name: location, label: Location, widget: string, required: false }
+
+          - name: products
+            label: Products
+            widget: list
+            summary: "{{fields.name}}"
+            fields:
+              - { name: name, label: Product name, widget: string }
+              - { name: category, label: Category, widget: string, hint: "e.g. Pharmacy & retail" }
+              - { name: summary, label: Short summary (on the card), widget: text }
+              - name: description
+                label: Full description (shown when the card is clicked)
+                widget: list
+                field: { name: paragraph, label: Paragraph, widget: text }
+              - name: features
+                label: Features
+                widget: list
+                required: false
+                field: { name: feature, label: Feature, widget: text }
+              - name: stack
+                label: Built with
+                widget: list
+                required: false
+                field: { name: tech, label: Technology, widget: string }
+              - { name: link, label: Product / demo URL, widget: string, required: false }
+
+          - name: values
+            label: Why Carica
+            widget: list
+            summary: "{{fields.title}}"
+            fields:
+              - { name: title, label: Title, widget: string }
+              - { name: text, label: Text, widget: text }
+
+          - { name: story, label: The name story, widget: text }
+
+          - name: founder
+            label: Founder
+            widget: object
+            fields:
+              - { name: name, label: Name, widget: string }
+              - { name: role, label: Role, widget: string }
+              - { name: bio, label: Short bio, widget: text }
+              - { name: portfolio, label: Portfolio URL, widget: string, required: false }

@@ -1,0 +1,97 @@
+{
+  "company": {
+    "name": "Carica Tech",
+    "pronunciation": "KA-ri-ka",
+    "tagline": "Software that runs pharmacies, labs and public services.",
+    "intro": "Carica Tech builds reliable business systems for healthcare and beyond — designed in Nigeria for the way people actually work, from the pharmacy counter to the lab bench to the roadside checkpoint.",
+    "instagram": "caricatech.io",
+    "email": "chinweokwu727@gmail.com",
+    "github": "https://github.com/caricatech",
+    "location": "Warri, Nigeria"
+  },
+  "products": [
+    {
+      "name": "Carica Pharma",
+      "category": "Pharmacy & retail",
+      "summary": "Run a pharmacy or store from one place — sales, stock, customers, suppliers, money and reports, on any device.",
+      "description": [
+        "Carica Pharma handles everything from the till to the stock room to the end-of-month figures, so owners always know what they sold, what they hold, who owes them and what they owe.",
+        "It is built for retail and community pharmacies, supermarkets and general stores, and businesses with several people on the till — each with their own login, permissions and cash drawer."
+      ],
+      "features": [
+        "Fast point of sale with barcode scanning — 2D pharmaceutical codes fill in batch and expiry automatically",
+        "Batch and expiry tracking with oldest-expiry-first selling, re-order levels and daily stock alerts by email",
+        "Prescriptions with refills, allergy warnings and a controlled-drugs register with witnessed balance checks",
+        "Retail and wholesale price lists, automatic promotions, and 7.5% VAT with an exportable VAT report",
+        "Customer and supplier ledgers, credit limits, PDF statements and weekly overdue reminders",
+        "Cash-drawer shifts, stock takes, returns and refunds, role-based permissions and a full audit log"
+      ],
+      "stack": ["Laravel", "Livewire", "PostgreSQL / MySQL", "Docker"],
+      "link": ""
+    },
+    {
+      "name": "Carica Lab",
+      "category": "Laboratory & diagnostics",
+      "summary": "Manage a medical laboratory or diagnostic centre end to end — registration, test orders, results, blood bank, billing and quality control.",
+      "description": [
+        "Carica Lab takes a patient through a diagnostic centre from start to finish: registration at the front desk, ordering investigations, sample and result handling in the lab and radiology, and payment at the cash point.",
+        "Each team gets its own dashboard — front desk, laboratory, radiology, cash point and admin — and every action is logged, so managers can track turnaround times, critical results and money in one place."
+      ],
+      "features": [
+        "Patient registration, electronic medical records and full result history",
+        "Test ordering, waiting list, result templates and automatic flagging of critical results",
+        "Turnaround-time (TAT) reports and referral tracking",
+        "Blood bank: donor records, eligibility screening and blood stock management",
+        "Quality control runs and equipment logs",
+        "Billing, deposits, pay-later accounts, refunds and patient statements",
+        "Inventory with bin cards, asset management, expenses and an activity log"
+      ],
+      "stack": ["Laravel", "Livewire", "Octane", "Docker"],
+      "link": ""
+    },
+    {
+      "name": "Carica Tax",
+      "category": "Revenue & enforcement",
+      "summary": "Collect and enforce daily vehicle tax — owners buy tickets online, and officers confirm payment in seconds by scanning a QR code.",
+      "description": [
+        "Vehicle owners register their vehicles, buy daily tax tickets for any number of days and pay online. Every paid ticket carries a QR code and ticket number that enforcement officers can scan or type in the field to confirm it is valid.",
+        "Administrators set prices per vehicle type, collect cash, issue and waive fines, and manage staff accounts — with every check and payment logged."
+      ],
+      "features": [
+        "Owner portal with generated Owner and Vehicle IDs and a full ticket history",
+        "Tickets priced by vehicle type and number of days, with no overlapping tickets for the same vehicle",
+        "Online payment via the Remita flow (card, bank transfer and USSD), plus cash collection by staff",
+        "QR code on every ticket, confirmed by camera scan, image scan, ticket number or payment reference",
+        "Fines that automatically suspend a vehicle until they are paid or waived",
+        "Separate Administrator and Enforcement officer roles, with every check logged"
+      ],
+      "stack": ["Java", "PostgreSQL", "JavaScript", "Tailwind CSS"],
+      "link": ""
+    }
+  ],
+  "values": [
+    {
+      "title": "Built from the inside",
+      "text": "Our founder spent four years as a hospital pharmacy technician before writing code. We build for workflows we have lived, not guessed."
+    },
+    {
+      "title": "Secure by default",
+      "text": "Role-based access, full audit logs and careful handling of patient and financial data, in line with NDPR."
+    },
+    {
+      "title": "Works anywhere",
+      "text": "Runs in the browser on any device — desktop at the counter, tablet in the lab, phone in the field."
+    },
+    {
+      "title": "Real support",
+      "text": "Onboarding, training and help when you need it — by Instagram, WhatsApp or remote desktop, explained in plain language."
+    }
+  ],
+  "story": "Carica is named after Carica papaya — the pawpaw tree. Its fruit, leaves and seeds have been used in medicine for generations, and it grows almost anywhere. That's what we want our software to be: genuinely useful, and at home wherever people work.",
+  "founder": {
+    "name": "Chinweokwu Onwuenwosi",
+    "role": "Founder & lead developer",
+    "bio": "A backend-focused full-stack developer who builds healthtech systems with PHP, Laravel and Livewire, and a former hospital pharmacy technician.",
+    "portfolio": "https://onwuenwosi.github.io/Portfolio/"
+  }
+}
