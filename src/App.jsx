@@ -92,11 +92,26 @@ const VALUE_ICONS = ['heart', 'shield', 'device', 'chat']
 function Logo() {
   return (
     <a href="#top" className="logo" aria-label={`${company.name} — home`}>
-      <span className="tile" aria-hidden="true">
-        <small>20</small>Ca
-      </span>
+      <svg className="logo-mark" viewBox="0 0 512 512" aria-hidden="true">
+        <defs>
+          <linearGradient id="logo-g" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stopColor="#FFB347" />
+            <stop offset="1" stopColor="#FF5E3A" />
+          </linearGradient>
+        </defs>
+        <rect width="512" height="512" rx="112" fill="#0F172A" />
+        <path
+          d="M355.6 172.4 A130 130 0 1 0 355.6 339.6"
+          fill="none"
+          stroke="url(#logo-g)"
+          strokeWidth="56"
+          strokeLinecap="round"
+        />
+        <circle cx="304" cy="256" r="26" fill="#2DD4BF" />
+      </svg>
       <span className="wordmark">
-        <span className="sr-only">Ca</span>rica <b>Tech</b>
+        carica<span className="wm-tech">tech</span>
+        <span className="wm-io">.io</span>
       </span>
     </a>
   )

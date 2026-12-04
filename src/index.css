@@ -1,19 +1,21 @@
 :root {
-  --bg: #fffaf5;
-  --bg-alt: #fff3e8;
+  --bg: #fbfaf8;
+  --bg-alt: #f4f1ec;
   --surface: #ffffff;
-  --text: #4b4540;
-  --text-h: #1c1410;
-  --muted: #8a7f76;
-  --border: #f0e4d8;
-  --accent: #ea580c; /* papaya */
+  --text: #475569;
+  --text-h: #0f172a;
+  --muted: #7c8595;
+  --border: #e8e4dd;
+  --accent: #f0532f; /* coral from the logo, darkened slightly for readable buttons */
   --accent-strong: #c2410c;
   --accent-ink: #ffffff;
-  --accent-soft: rgba(234, 88, 12, 0.1);
-  --leaf: #15803d;
-  --leaf-soft: rgba(21, 128, 61, 0.1);
-  --contact-bg: #1c1410;
-  --shadow: 0 1px 2px rgba(28, 20, 16, 0.04), 0 12px 32px -16px rgba(28, 20, 16, 0.18);
+  --accent-soft: rgba(255, 94, 58, 0.1);
+  --coral: #ff5e3a;
+  --teal: #0d9488;
+  --leaf: #0d9488;
+  --leaf-soft: rgba(45, 212, 191, 0.14);
+  --contact-bg: #0f172a;
+  --shadow: 0 1px 2px rgba(15, 23, 42, 0.04), 0 12px 32px -16px rgba(15, 23, 42, 0.18);
   --font: 'Plus Jakarta Sans', system-ui, 'Segoe UI', Roboto, sans-serif;
 
   color-scheme: light;
@@ -25,40 +27,44 @@
 
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme='light']) {
-    --bg: #120d0a;
-    --bg-alt: #1a130f;
-    --surface: #1e1612;
-    --text: #c9bfb7;
-    --text-h: #fbf5f0;
-    --muted: #9a8f86;
-    --border: #2e241e;
-    --accent: #fb923c;
-    --accent-strong: #fdba74;
-    --accent-ink: #1c1006;
-    --accent-soft: rgba(251, 146, 60, 0.13);
-    --leaf: #4ade80;
-    --leaf-soft: rgba(74, 222, 128, 0.12);
-    --contact-bg: #26190f;
+    --bg: #0b1120;
+    --bg-alt: #0f172a;
+    --surface: #131c31;
+    --text: #b6c0cf;
+    --text-h: #f8fafc;
+    --muted: #8692a6;
+    --border: #1f2a40;
+    --accent: #ff6b47;
+    --accent-strong: #ffb347;
+    --accent-ink: #1a0b05;
+    --accent-soft: rgba(255, 94, 58, 0.14);
+    --coral: #ff6b47;
+    --teal: #2dd4bf;
+    --leaf: #2dd4bf;
+    --leaf-soft: rgba(45, 212, 191, 0.13);
+    --contact-bg: #131c31;
     --shadow: 0 1px 2px rgba(0, 0, 0, 0.35), 0 12px 32px -16px rgba(0, 0, 0, 0.7);
     color-scheme: dark;
   }
 }
 
 :root[data-theme='dark'] {
-  --bg: #120d0a;
-  --bg-alt: #1a130f;
-  --surface: #1e1612;
-  --text: #c9bfb7;
-  --text-h: #fbf5f0;
-  --muted: #9a8f86;
-  --border: #2e241e;
-  --accent: #fb923c;
-  --accent-strong: #fdba74;
-  --accent-ink: #1c1006;
-  --accent-soft: rgba(251, 146, 60, 0.13);
-  --leaf: #4ade80;
-  --leaf-soft: rgba(74, 222, 128, 0.12);
-  --contact-bg: #26190f;
+  --bg: #0b1120;
+  --bg-alt: #0f172a;
+  --surface: #131c31;
+  --text: #b6c0cf;
+  --text-h: #f8fafc;
+  --muted: #8692a6;
+  --border: #1f2a40;
+  --accent: #ff6b47;
+  --accent-strong: #ffb347;
+  --accent-ink: #1a0b05;
+  --accent-soft: rgba(255, 94, 58, 0.14);
+  --coral: #ff6b47;
+  --teal: #2dd4bf;
+  --leaf: #2dd4bf;
+  --leaf-soft: rgba(45, 212, 191, 0.13);
+  --contact-bg: #131c31;
   --shadow: 0 1px 2px rgba(0, 0, 0, 0.35), 0 12px 32px -16px rgba(0, 0, 0, 0.7);
   color-scheme: dark;
 }
