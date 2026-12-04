@@ -1,9 +1,8 @@
 {
   "company": {
     "name": "Carica Tech",
-    "pronunciation": "KA-ri-ka",
     "tagline": "We build apps that fit the way you work.",
-    "intro": "Carica Tech designs and builds web apps for any kind of business or organisation — shops and pharmacies, labs and clinics, non-profits, schools and startups. From point-of-sale and records systems to donor platforms and custom tools, designed in Nigeria and built to last.",
+    "intro": "Carica Tech designs and builds web apps for any kind of business or organisation — shops and pharmacies, labs and clinics, non-profits, schools and startups. Every app can be customised to suit your operations, and run online, offline or both, depending on your resources.",
     "instagram": "caricatech.io",
     "email": "",
     "github": "https://github.com/caricatech",
@@ -68,21 +67,20 @@
   ],
   "values": [
     {
-      "title": "Built around your work",
-      "text": "We learn how your team actually works before writing a line of code, so the software fits the job — not the other way round."
+      "title": "Customised to your operations",
+      "text": "Every system is tailored to how you actually run things — your workflows, roles, forms, reports and branding. We adapt the software to you, not the other way round."
+    },
+    {
+      "title": "Online or offline",
+      "text": "Run it in the cloud and reach it from anywhere, or on a local server in your office that keeps working without internet — or both. We set it up to match your resources."
     },
     {
       "title": "Secure by default",
       "text": "Role-based access, full audit logs and careful handling of personal and financial data, in line with NDPR."
     },
     {
-      "title": "Works anywhere",
-      "text": "Runs in the browser on any device — desktop in the office, tablet on the floor, phone on the go."
-    },
-    {
       "title": "Real support",
       "text": "Onboarding, training and help when you need it — by Instagram, WhatsApp or remote desktop, explained in plain language."
     }
-  ],
-  "story": "Carica is named after Carica papaya — the pawpaw tree. Its fruit, leaves and seeds are all useful, and it grows almost anywhere. That's what we want our software to be: genuinely useful, and at home in any kind of business."
+  ]
 }

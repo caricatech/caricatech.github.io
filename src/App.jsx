@@ -3,7 +3,7 @@ import content from './content.json'
 import './App.css'
 
 // All text is edited from the admin page (/admin) or directly in src/content.json
-const { company, products = [], values = [], story = '', founder } = content
+const { company, products = [], values = [] } = content
 
 const ig = (company.instagram || '').trim().replace(/^@/, '')
 const igProfile = ig && `https://www.instagram.com/${ig}/`
@@ -12,7 +12,6 @@ const igDm = ig && `https://ig.me/m/${ig}` // opens a DM in the Instagram app
 const NAV = [
   { id: 'products', label: 'Products' },
   { id: 'why', label: 'Why Carica' },
-  { id: 'about', label: 'About' },
   { id: 'contact', label: 'Contact' },
 ]
 
@@ -74,6 +73,8 @@ function Icon({ name }) {
       </>
     ),
     spark: <path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6" />,
+    sliders: <path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M14 4v4M8 10v4M16 16v4" />,
+    cloud: <path d="M7 18a4 4 0 0 1-.5-8 6 6 0 0 1 11.5 1.5A3.5 3.5 0 0 1 17.5 18Z" />,
     shield: <path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6l-8-3Z" />,
     device: (
       <>
@@ -95,7 +96,7 @@ function Icon({ name }) {
 }
 
 const PRODUCT_ICONS = ['pharma', 'lab', 'ngo', 'spark']
-const VALUE_ICONS = ['heart', 'shield', 'device', 'chat']
+const VALUE_ICONS = ['sliders', 'cloud', 'shield', 'chat']
 
 function Logo() {
   return (
@@ -259,6 +260,14 @@ function ProductDialog({ product, onClose }) {
               </ul>
             </>
           )}
+          <div className="dialog-note">
+            <span>
+              <Icon name="sliders" /> Customisable to your operations
+            </span>
+            <span>
+              <Icon name="cloud" /> Runs online, offline or both
+            </span>
+          </div>
           <div className="dialog-actions">
             {igDm && (
               <a className="btn btn-primary" href={igDm} target="_blank" rel="noreferrer">
@@ -347,36 +356,6 @@ function Why() {
   )
 }
 
-function About() {
-  return (
-    <section className="section" id="about">
-      <div className="container about-grid">
-        <div>
-          <p className="kicker">The name</p>
-          <h2>
-            Why “Carica”?{' '}
-            {company.pronunciation && <span className="say">say it {company.pronunciation}</span>}
-          </h2>
-          <p className="lead">{story}</p>
-        </div>
-        {founder?.name && (
-          <div className="card founder">
-            <p className="kicker">Founder</p>
-            <h3>{founder.name}</h3>
-            <p className="role">{founder.role}</p>
-            <p>{founder.bio}</p>
-            {founder.portfolio && (
-              <a className="text-link" href={founder.portfolio} target="_blank" rel="noreferrer">
-                See {founder.name.split(' ')[0]}’s portfolio <Icon name="arrow" />
-              </a>
-            )}
-          </div>
-        )}
-      </div>
-    </section>
-  )
-}
-
 function Contact() {
   return (
     <section className="section" id="contact">
@@ -442,7 +421,6 @@ export default function App() {
         <Hero />
         <Products />
         <Why />
-        <About />
         <Contact />
       </main>
       <Footer />

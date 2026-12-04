@@ -32,7 +32,6 @@ collections:
             collapsed: false
             fields:
               - { name: name, label: Company name, widget: string }
-              - { name: pronunciation, label: Pronunciation, widget: string, required: false, hint: "e.g. KA-ri-ka" }
               - { name: tagline, label: Headline, widget: string }
               - { name: intro, label: Intro paragraph, widget: text }
               - { name: instagram, label: Instagram handle, widget: string, required: false, hint: "Without the @, e.g. caricatech.io" }
@@ -66,5 +65,3 @@ collections:
             fields:
               - { name: title, label: Title, widget: string }
               - { name: text, label: Text, widget: text }
-
-          - { name: story, label: The name story, widget: text }
